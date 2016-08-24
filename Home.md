@@ -32,7 +32,7 @@ Dado que la cartografía descargada de la SEC en formato FXCC y DXF está compue
 # Descarga, instalación, y soporte de SEC4QGIS
 Debe tenerse en cuenta que este complemento es un desarrollo particular y personal de su autor, y que el soporte se dará **exclusivamente** a través de la web <http://sec4qgis.tk>
 
-Por favor, consulte la sección de [vídeotutoriales](./Videotutoriales) para ver paso a paso cómo descargar e instalar SEC4QGIS. En uno de los tutoriales se explica que existen dos procedimientos posibles: la instalación a través del repositorio (que es la opción recomendada), y la instalación manual (para casos en los que el repositorio no sea accesible). 
+Por favor, consulte la sección de [vídeotutoriales](./Videotutoriales) para ver paso a paso cómo descargar e instalar SEC4QGIS. En uno de los tutoriales se explica que existen dos procedimientos posibles: la instalación a través de los repositorios (tanto [el oficial](http://plugins.qgis.org/plugins/SEC4QGIS/), como [el no oficial](http://sec4qgis.tk/plugins.php)), y la instalación manual (para casos en los que los repositorios no sean accesibles).
 
 Puede consultar el resto de [vídeotutoriales](./Videotutoriales) para ver algunos ejemplos del uso el complemento, aunque se recomienda que lea detenidamente el [manual de ayuda](https://raw.githubusercontent.com/yeahmike/sec4qgis/master/help/ayuda.pdf), ya que en él se aclaran múltiples conceptos que son esenciales para poder usar SEC4QGIS adecuadamente.
 
