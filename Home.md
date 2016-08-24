@@ -34,7 +34,7 @@ Por favor, consulte la sección de [vídeotutoriales](./Videotutoriales) para ve
 
 Puede consultar el resto de [vídeotutoriales](./Videotutoriales) para ver algunos ejemplos del uso el complemento, aunque se recomienda que lea detenidamente el manual de ayuda que acompaña al complemento, ya que en él se aclaran múltiples conceptos que son esenciales para poder usarlo adecuadamente.
 
-Para poder escribir en la sección de incidencias, deberá leer [las normas de redacción](./Normas-de-redacción-de-incidencias). Una vez leídas, para comentar las dudas, fallos, o mejoras que se quieran aportar será necesario estar registrado en <https://GitHub.com>. Por favor, revise el apartado de normas de redacción antes de escribir.
+Antes de escribir en la sección de incidencias deberá leer [las normas de redacción](./Normas-de-redacción-de-incidencias). Una vez leídas, para comentar las dudas, fallos, o mejoras que se quieran aportar será necesario estar registrado en <https://GitHub.com>. 
 
 
 
