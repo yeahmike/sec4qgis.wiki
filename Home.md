@@ -34,7 +34,7 @@ Debe tenerse en cuenta que este complemento es un desarrollo particular y person
 
 Por favor, consulte la sección de [vídeotutoriales](./Videotutoriales) para ver paso a paso cómo descargar e instalar SEC4QGIS. En uno de los tutoriales se explica que existen dos procedimientos posibles: la instalación a través del repositorio (que es la opción recomendada), y la instalación manual (para casos en los que el repositorio no sea accesible). 
 
-Puede consultar el resto de [vídeotutoriales](./Videotutoriales) para ver algunos ejemplos del uso el complemento, aunque se recomienda que lea detenidamente el [manual de ayuda](https://raw.githubusercontent.com/yeahmike/sec4qgis/master/help/ayuda.pdf) que acompaña al complemento, ya que en él se aclaran múltiples conceptos que son esenciales para poder usarlo adecuadamente.
+Puede consultar el resto de [vídeotutoriales](./Videotutoriales) para ver algunos ejemplos del uso el complemento, aunque se recomienda que lea detenidamente el [manual de ayuda](https://raw.githubusercontent.com/yeahmike/sec4qgis/master/help/ayuda.pdf), ya que en él se aclaran múltiples conceptos que son esenciales para poder usar SEC4QGIS adecuadamente.
 
 Antes de escribir en la sección de incidencias deberá leer [las normas de redacción](./Normas-de-redacción-de-incidencias). Una vez leídas, para comentar las dudas, fallos, o mejoras que se quieran aportar será necesario estar registrado en <https://GitHub.com>. 
 
