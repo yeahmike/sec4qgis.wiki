@@ -1,0 +1,17 @@
+# Mejoras previstas (Roadmap)
+
+A continuación se relacionan algunos de los hitos más significativos de la hoja de ruta (Roadmap):
+
+* Realizar una limpieza automática de los ficheros temporales del complemento.
+* Importar y exportar GML INSPIRE de construcciones, para poder aportar sus coordenadas en soporte electrónico.
+* Descargar la cartografía catastral directamente a QGIS.
+
+Como se puede ver, no tienen fecha prevista porque se irán implementado conforme sea posible, pero los que aparecen al principio de la lista _probablemente_ se acometerán antes. 
+
+# Historial de cambios (Changelog)
+
+## v1.0.0 (2016-08-24)
+Se libera la primera versión de SEC4QGIS.
+
+## v1.0.0-Alpha (2016-06-30)
+Comienza el desarrollo del complemento.
