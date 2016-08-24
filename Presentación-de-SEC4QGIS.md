@@ -37,3 +37,4 @@ Puede consultar el resto de [vídeotutoriales](./Videotutoriales) para ver algun
 Para poder escribir en la [sección de incidencias](../issues) y comentar las [dudas](../issues?q=label%3Aduda), [fallos](../labels/fallo), o [mejoras](../labels/mejora) que se quieran aportar será necesario que el usuario esté registrado.
 
 
+
