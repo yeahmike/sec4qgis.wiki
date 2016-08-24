@@ -26,13 +26,15 @@ Por desgracia, QGIS presenta algunas limitaciones para la edición de la cartogr
 
 El complemento SEC4QGIS permite ambas cosas, pudiendo así importar cartografía en formato FXCC (que es el DXF que genera la Dirección General del Catastro -DGC-) y GML, editarla con las herramientas de QGIS, y exportarla a GML.
 
+Dado que la cartografía descargada de la SEC en formato FXCC y DXF está compuesta por polilíneas, SEC4QGIS las transformará en multipolígonos editables al importarlas. Así mismo, también permitirá importar directamente los ZIP de los FXCC, ya que los descomprimirá automáticamente cargando todos los DXF que contengan.
+
 
 # Descarga, instalación, y soporte de SEC4QGIS
 Debe tenerse en cuenta que este complemento es un desarrollo particular y personal de su autor, y que el soporte se dará **exclusivamente** a través de la web <http://sec4qgis.tk>
 
 Por favor, consulte la sección de [vídeotutoriales](./Videotutoriales) para ver paso a paso cómo descargar e instalar SEC4QGIS. En uno de los tutoriales se explica que existen dos procedimientos posibles: la instalación a través del repositorio (que es la opción recomendada), y la instalación manual (para casos en los que el repositorio no sea accesible). 
 
-Puede consultar el resto de [vídeotutoriales](./Videotutoriales) para ver algunos ejemplos del uso el complemento, aunque se recomienda que lea detenidamente el manual de ayuda que acompaña al complemento, ya que en él se aclaran múltiples conceptos que son esenciales para poder usarlo adecuadamente.
+Puede consultar el resto de [vídeotutoriales](./Videotutoriales) para ver algunos ejemplos del uso el complemento, aunque se recomienda que lea detenidamente el [manual de ayuda](https://raw.githubusercontent.com/yeahmike/sec4qgis/master/help/ayuda.pdf) que acompaña al complemento, ya que en él se aclaran múltiples conceptos que son esenciales para poder usarlo adecuadamente.
 
 Antes de escribir en la sección de incidencias deberá leer [las normas de redacción](./Normas-de-redacción-de-incidencias). Una vez leídas, para comentar las dudas, fallos, o mejoras que se quieran aportar será necesario estar registrado en <https://GitHub.com>. 
 
