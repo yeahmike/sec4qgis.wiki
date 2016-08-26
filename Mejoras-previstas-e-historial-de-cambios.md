@@ -10,7 +10,7 @@ Como se puede ver, no tienen fecha prevista porque se irán implementado conform
 # Historial de cambios (Changelog)
 
 ## v1.0.1 (2016-08-26)
-+ Se vacía el directorio de descompresión cada vez que se arranca QGIS.
++ Se vacía el temporal del complemento cada vez que se arranca QGIS.
 + Si se sobrescribe un proyecto, se vacía el directorio de capas del proyecto.
 + Se corrigen algunos fallos menores del interfaz.
 
