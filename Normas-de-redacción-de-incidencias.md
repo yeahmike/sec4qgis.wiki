@@ -1,5 +1,5 @@
 # Introducción
-Para poder escribir en la [sección de incidencias](../../issues) y comentar las [dudas](../../issues?q=label%3Aduda), [fallos](../../labels/fallo), o [mejoras](../../labels/mejora) que se quieran aportar será necesario que el usuario esté registrado en [GitHub](https://GitHub.com).
+Para poder escribir en la [sección de incidencias](../issues) y comentar las [dudas](../issues?q=label%3Aduda), [fallos](../labels/fallo), o [mejoras](../labels/mejora) que se quieran aportar será necesario que el usuario esté registrado en [GitHub](https://github.com).
 
 Se ruega que se lea detenidamente las siguientes normas de redacción antes de escribir su incidencia, ya que su cumplimiento facilitará el que se pueda obtener una solución mejor y más rápida.
 
@@ -36,7 +36,7 @@ Animo desde aquí a la participación activa de todos para poder compartir el co
 # Normas para solicitar una mejora
 Para poder atender correctamente una solicitud de mejora del complemento SEC4QGIS deben aportarse al menos los siguientes datos:
 
-1. Comprobar si la mejora que se va a solicitar ya está presente en la [hoja de ruta](../Mejoras-previstas-e-historial-de-cambios).
+1. Comprobar si la mejora que se va a solicitar ya está presente en la [hoja de ruta](Mejoras-previstas-e-historial-de-cambios).
 1. Descripción detallada de la mejora propuesta.
 1. Justificación del impacto positivo que tendría en el interés general de los usuarios.
 
