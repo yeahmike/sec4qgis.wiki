@@ -36,7 +36,7 @@ Animo desde aquí a la participación activa de todos para poder compartir el co
 # Normas para solicitar una mejora
 Para poder atender correctamente una solicitud de mejora del complemento SEC4QGIS deben aportarse al menos los siguientes datos:
 
-1. Comprobar si la mejora que se va a solicitar ya está presente en la [hoja de ruta](Mejoras-previstas-e-historial-de-cambios).
+1. Comprobar que la mejora que se va a solicitar _no_ está ya entre las previstas de la [hoja de ruta](Mejoras-previstas-e-historial-de-cambios).
 1. Descripción detallada de la mejora propuesta.
 1. Justificación del impacto positivo que tendría en el interés general de los usuarios.
 
