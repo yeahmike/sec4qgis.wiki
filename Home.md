@@ -36,7 +36,5 @@ Consulte la sección de [vídeotutoriales](Videotutoriales) para ver paso a paso
 
 Puede consultar el resto de [vídeotutoriales](Videotutoriales) para ver algunos ejemplos del uso el complemento. Así mismo se recomienda que lea detenidamente el [manual de ayuda](https://raw.githubusercontent.com/yeahmike/sec4qgis/master/help/ayuda.pdf), ya que en él se aclaran múltiples conceptos que son esenciales para poder usar SEC4QGIS adecuadamente.
 
-Por favor, lea [las normas de redacción](Normas-de-redacción-de-incidencias) antes de escribir en la sección de incidencias. Una vez leídas, para plantear las dudas, fallos, o mejoras será necesario estar registrado en <https://GitHub.com>. 
-
-
+Por favor, lea [las normas de redacción](Normas-de-redacción-de-incidencias) antes de escribir en la sección de incidencias. Una vez leídas, para plantear las dudas, fallos, o mejoras será necesario estar registrado en [GitHub](https://github.com). 
 
