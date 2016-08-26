@@ -1,5 +1,5 @@
 # Introducción
-Para poder escribir en la [sección de incidencias](../issues) y comentar las [dudas](../issues?q=label%3Aduda), [fallos](../labels/fallo), o [mejoras](../labels/mejora) que se quieran aportar será necesario que el usuario esté registrado.
+Para poder escribir en la [sección de incidencias](../../issues) y comentar las [dudas](../../issues?q=label%3Aduda), [fallos](../../labels/fallo), o [mejoras](../../labels/mejora) que se quieran aportar será necesario que el usuario esté registrado en [GitHub](https://GitHub.com).
 
 Se ruega que se lea detenidamente las siguientes normas de redacción antes de escribir su incidencia, ya que su cumplimiento facilitará el que se pueda obtener una solución mejor y más rápida.
 
