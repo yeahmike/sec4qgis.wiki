@@ -18,7 +18,7 @@ Los motivos para utilizar un Sistema de Información Geográfica (SIG, o GIS, se
 * Además, presenta una arquitectura ampliable mediante complementos (o plugins) escritos en Python, que es un lenguaje orientado a objetos de gran difusión.
 
 
-# ¿Porqué utilizar el complemento SEC para QGIS?
+# ¿Porqué utilizar el complemento SEC4QGIS?
 Por desgracia, QGIS presenta algunas limitaciones para la edición de la cartografía catastral, como por ejemplo:
 
 * QGIS puede importar ficheros en formato DXF y GML, pero no permite editarlos.
