@@ -1,9 +1,9 @@
 # Mejoras previstas (Roadmap)
 
-A continuación se relacionan algunos de los hitos más significativos de la hoja de ruta (Roadmap):
+A continuación se relacionan algunos de los hitos más significativos de la hoja de ruta (Roadmap), así como su porcentaje aproximado de desarrollo:
 
-* Importar y exportar GML INSPIRE de construcciones, para poder aportar sus coordenadas en soporte electrónico.
-* Descargar la cartografía catastral directamente a QGIS.
+* [20%] Importar y exportar GML INSPIRE de construcciones, para poder aportar sus coordenadas en soporte electrónico. 
+* [20%] Descargar la cartografía catastral directamente a QGIS.
 
 Como se puede ver, no tienen fecha prevista porque se irán implementado conforme sea posible, pero los que aparecen al principio de la lista _probablemente_ se acometerán antes. 
 
