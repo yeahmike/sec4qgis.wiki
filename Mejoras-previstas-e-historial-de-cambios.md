@@ -11,7 +11,7 @@ Como se puede ver, no tienen fecha prevista porque se irán implementado conform
 
 ## v1.0.2 (2016-08-30)
 + Quitados los mensajes encadenados de error crítico de importación (resultaba confuso, y con el primero es suficiente).
-+ Corregido fallo de exportación que no marcaba como defectuosas las parcelas de la `DGC` con `localId` blanco o nulo.
++ Corregido fallo de exportación que no marcaba como defectuosas las parcelas de ya existentes en Catastro con identificador blanco o nulo.
 
 ## v1.0.1 (2016-08-26)
 + Se vacía el temporal del complemento cada vez que se arranca QGIS.
