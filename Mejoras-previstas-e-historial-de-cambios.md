@@ -10,7 +10,7 @@ Como se puede ver, no tienen fecha prevista porque se irán implementado conform
 # Historial de cambios (Changelog)
 
 ## v1.0.3 (2016-09-07)
-+ Modifico el fichero metadata para soslayar un fallo de QGIS presente en la versión 2.16 y posteriores.
++ Modifico el fichero `metadata` para soslayar un fallo de QGIS presente en la versión 2.16 y posteriores.
 
 ## v1.0.2 (2016-08-30)
 + Quitados los mensajes encadenados de error crítico de importación (resultaba confuso, y con el primero es suficiente).
