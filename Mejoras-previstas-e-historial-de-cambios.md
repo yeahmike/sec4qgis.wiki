@@ -9,6 +9,9 @@ Como se puede ver, no tienen fecha prevista porque se irán implementado conform
 
 # Historial de cambios (Changelog)
 
+## v1.0.4 (2017-10-12)
++ Actualizada importación y exportación de GML para aceptar y generar ficheros en formato GML INSPIRE de parcela catastral en sus versiones 3 y 4.
+
 ## v1.0.3 (2016-09-07)
 + Se modifica el fichero `metadata` para soslayar un fallo de QGIS presente en la versión 2.16 y posteriores.
 
