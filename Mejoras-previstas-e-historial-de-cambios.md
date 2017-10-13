@@ -2,8 +2,8 @@
 
 A continuación se relacionan algunos de los hitos más significativos de la hoja de ruta (Roadmap), así como su porcentaje aproximado de desarrollo:
 
-* [70%] Importar y exportar construcciones y cultivos en formato GML INSPIRE, para poder aportar sus coordenadas en soporte electrónico. 
-* [50%] Descargar la cartografía catastral directamente a QGIS.
+* [90%] Importar y exportar construcciones y cultivos en formato GML INSPIRE, para poder aportar sus coordenadas en soporte electrónico. 
+* [100%] Descargar la cartografía catastral directamente a QGIS.
 
 Como se puede ver, no tienen fecha prevista porque se irán implementado conforme sea posible, pero los que aparecen al principio de la lista _probablemente_ se acometerán antes. 
 
