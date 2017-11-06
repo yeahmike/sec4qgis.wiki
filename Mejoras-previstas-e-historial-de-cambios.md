@@ -9,6 +9,9 @@ Como se puede ver, no tienen fecha prevista porque se irán implementado conform
 
 # Historial de cambios (Changelog)
 
+## v1.0.5 (2017-11-06)
++ Corregidos varios fallos en el manejo de ficheros y archivos en GNU/Linux.
+
 ## v1.0.4 (2017-10-12)
 + Actualizada importación y exportación de GML para aceptar y generar ficheros en formato GML INSPIRE de parcela catastral en sus versiones 3 y 4.
 
